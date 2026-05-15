@@ -1,2 +1,0 @@
-# College_chatbot
-College_chatbot_description
